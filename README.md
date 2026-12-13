@@ -52,3 +52,11 @@ El proyecto se encuentra organizado en carpetas independientes para cada ejercic
 * **Relaciones entre clases:** Se establecen asociaciones y relaciones de composición para representar la administración de empleados y habitaciones, así como la asignación de huéspedes.
 * **Manejo de excepciones:** Se implementan estructuras `try` y `catch` para controlar errores relacionados con datos inválidos, formatos incorrectos y operaciones no permitidas.
 * **Validación de datos:** Se comprueba que la información ingresada cumpla las condiciones establecidas, incluyendo campos obligatorios, números de habitación válidos
+
+👨‍🏫 Docente
+
+Walter Hugo Arboleda Mazo — Ingeniería de Sistemas
+
+👨‍💻 Autor
+
+Estudiante: Emanuel Cuervo Villegas — Ingeniería de Sistemas
